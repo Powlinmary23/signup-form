@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/signup-form/static/css/main.212ee7c6.css",
+    "main.js": "/signup-form/static/js/main.ba9a2404.js",
+    "index.html": "/signup-form/index.html",
+    "main.212ee7c6.css.map": "/signup-form/static/css/main.212ee7c6.css.map",
+    "main.ba9a2404.js.map": "/signup-form/static/js/main.ba9a2404.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.212ee7c6.css",
+    "static/js/main.ba9a2404.js"
+  ]
+}
